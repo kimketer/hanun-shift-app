@@ -1,8 +1,8 @@
 // 앱 파일을 기기에 저장해 두었다가 인터넷이 없어도 열리게 한다. 일정 데이터는 여기서 다루지 않는다(기기 저장소에만 있음).
 // BUILD 와 PRECACHE 는 빌드할 때 채워진다(scripts/sw-precache.ts): 빌드마다 캐시 이름이 달라지고,
 // 첫 방문 때 화면 파일과 JS·CSS 를 한 묶음으로 저장한다.
-const BUILD = 'b329a10688b0';
-const PRECACHE = ["./", "./ads.txt", "./apple-touch-icon.png", "./assets/index-DR2I4Zpd.js", "./assets/index-NlE0xLNd.css", "./assets/Pretendard-Bold.subset-NvQkMce4.woff2", "./assets/Pretendard-Regular.subset-BZqc2FCe.woff2", "./assets/SUIT-Bold-b5xADI3O.woff2", "./assets/SUIT-Regular-CFOUFGy7.woff2", "./favicon-32.png", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./icon.svg", "./licenses/Pretendard-OFL.txt", "./licenses/SUIT-OFL.txt", "./manifest.webmanifest", "./privacy.html"];
+const BUILD = '91cf3cee95da';
+const PRECACHE = ["./", "./ads.txt", "./apple-touch-icon.png", "./assets/index-C2UjA5Z8.js", "./assets/index-NlE0xLNd.css", "./assets/Pretendard-Bold.subset-NvQkMce4.woff2", "./assets/Pretendard-Regular.subset-BZqc2FCe.woff2", "./assets/SUIT-Bold-b5xADI3O.woff2", "./assets/SUIT-Regular-CFOUFGy7.woff2", "./favicon-32.png", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./icon.svg", "./licenses/Pretendard-OFL.txt", "./licenses/SUIT-OFL.txt", "./manifest.webmanifest", "./privacy.html"];
 const PREFIX = 'hanun-shift-';
 const CACHE = PREFIX + BUILD;
 
